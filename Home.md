@@ -1,1 +1,1 @@
-Welcome to the DC_Wiki wiki!
+欢迎来到DC
